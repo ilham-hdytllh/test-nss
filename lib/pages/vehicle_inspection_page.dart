@@ -801,12 +801,15 @@ class _InspeksiKendaraanPageState extends State<InspeksiKendaraanPage> {
               children: [
                 Icon(icon, color: Colors.indigo.shade800, size: 20),
                 const SizedBox(width: 8),
-                Text(
-                  title,
-                  style: TextStyle(
-                    fontSize: 15,
-                    fontWeight: FontWeight.bold,
-                    color: Colors.indigo.shade900,
+                Expanded(
+                  child: Text(
+                    title,
+                    style: TextStyle(
+                      fontSize: 15,
+                      fontWeight: FontWeight.bold,
+
+                      color: Colors.indigo.shade900,
+                    ),
                   ),
                 ),
               ],
